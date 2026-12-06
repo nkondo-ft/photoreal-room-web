@@ -1,0 +1,4 @@
+node_modules/
+web/public/data/
+web/dist*/
+*.log

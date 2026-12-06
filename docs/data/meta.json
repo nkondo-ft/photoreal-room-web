@@ -1,0 +1,1705 @@
+{
+ "frame": 300,
+ "sun": {
+  "dir": [
+   0.7726312875747681,
+   -0.3476841151714325,
+   0.531184196472168
+  ],
+  "strength": 16.0,
+  "color": [
+   1.0,
+   0.8500000238418579,
+   0.6800000071525574
+  ],
+  "angle_deg": 0.59999999535218
+ },
+ "ev": 2.2799999713897705,
+ "materials": {
+  "M_phone_glass": {
+   "src": "M_phone_glass",
+   "glass": true,
+   "color": [
+    0.006,
+    0.006,
+    0.008
+   ],
+   "roughV": 0.21,
+   "metal": 0.0
+  },
+  "M_glass": {
+   "src": "M_glass",
+   "glass": true
+  },
+  "M_ex_jp_corridor": {
+   "src": "M_ex_jp_corridor",
+   "glass": false,
+   "emit": 0.0,
+   "emitImage": "facade_corridor_night.png",
+   "base": "facade_corridor_day.png",
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "M_ex_jp_balcony": {
+   "src": "M_ex_jp_balcony",
+   "glass": false,
+   "emit": 0.0,
+   "emitImage": "facade_balcony_night.png",
+   "base": "facade_balcony_day.png",
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "M_ex_Facade020A": {
+   "src": "M_ex_Facade020A",
+   "glass": false,
+   "emit": 0.0,
+   "emitImage": "Facade020A_2K-JPG_Emission.jpg",
+   "base": "Facade020A_2K-JPG_Color.jpg",
+   "rough": "Facade020A_2K-JPG_Roughness.jpg",
+   "metal": 0.0
+  },
+  "M_ex_ground": {
+   "src": "M_ex_ground",
+   "glass": false,
+   "color": [
+    0.25,
+    0.25,
+    0.25
+   ],
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "M_ex_concrete_pole": {
+   "src": "M_ex_concrete_pole",
+   "glass": false,
+   "color": [
+    0.42,
+    0.41,
+    0.39
+   ],
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "M_ex_wire": {
+   "src": "M_ex_wire",
+   "glass": false,
+   "color": [
+    0.02,
+    0.02,
+    0.02
+   ],
+   "roughV": 0.6,
+   "metal": 0.0
+  },
+  "M_shelf_wood": {
+   "src": "M_shelf_wood",
+   "glass": false,
+   "base": "american_walnut_veneer_diff_2k.jpg",
+   "tint": [
+    1.02,
+    0.66,
+    0.44
+   ],
+   "rough": "american_walnut_veneer_rough_2k.jpg",
+   "metal": 0.0,
+   "normal": "american_walnut_veneer_nor_gl_2k.jpg"
+  },
+  "M_cap_brown": {
+   "src": "M_cap_brown",
+   "glass": false,
+   "color": [
+    0.3,
+    0.2,
+    0.14
+   ],
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "M_hole_dark": {
+   "src": "M_hole_dark",
+   "glass": false,
+   "color": [
+    0.006,
+    0.006,
+    0.006
+   ],
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "tripo_material_8773a1d9-8b92-45dd-95df-ca0fec4f6269.001": {
+   "src": "tripo_material_8773a1d9-8b92-45dd-95df-ca0fec4f6269.001",
+   "glass": false,
+   "base": "office_chair_3d_model_basecolor.jpg.003",
+   "rm": "office_chair_3d_model_rm.jpg.003",
+   "normal": "office_chair_3d_model_normal.png.003"
+  },
+  "M_walnut": {
+   "src": "M_walnut",
+   "glass": false,
+   "base": "walnut_veneer_02_diff_2k.jpg",
+   "tint": [
+    0.62,
+    0.47,
+    0.38
+   ],
+   "rough": "walnut_veneer_02_rough_2k.jpg",
+   "metal": 0.0,
+   "normal": "walnut_veneer_02_nor_gl_2k.jpg"
+  },
+  "M_aluminium_dark": {
+   "src": "M_aluminium_dark",
+   "glass": false,
+   "color": [
+    0.1,
+    0.1,
+    0.1
+   ],
+   "roughV": 1.0,
+   "metal": 1.0
+  },
+  "M_chrome": {
+   "src": "M_chrome",
+   "glass": false,
+   "color": [
+    0.75,
+    0.75,
+    0.75
+   ],
+   "roughV": 1.0,
+   "metal": 1.0
+  },
+  "M_plastic_black_matte": {
+   "src": "M_plastic_black_matte",
+   "glass": false,
+   "color": [
+    0.03,
+    0.03,
+    0.03
+   ],
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "M_walnut_desk_used": {
+   "src": "M_walnut_desk_used",
+   "glass": false,
+   "base": "walnut_veneer_02_diff_2k.jpg",
+   "tint": [
+    0.62,
+    0.47,
+    0.38
+   ],
+   "rough": "walnut_veneer_02_rough_2k.jpg",
+   "metal": 0.0,
+   "normal": "walnut_veneer_02_nor_gl_2k.jpg"
+  },
+  "M_light_wood": {
+   "src": "M_light_wood",
+   "glass": false,
+   "base": "smoked_walnut_veneer_diff_2k.jpg",
+   "tint": [
+    1.0,
+    0.92,
+    0.82
+   ],
+   "rough": "smoked_walnut_veneer_rough_2k.jpg",
+   "metal": 0.0,
+   "normal": "smoked_walnut_veneer_nor_gl_2k.jpg"
+  },
+  "M_brass": {
+   "src": "M_brass",
+   "glass": false,
+   "color": [
+    0.7,
+    0.52,
+    0.24
+   ],
+   "roughV": 1.0,
+   "metal": 1.0
+  },
+  "M_walnut_sideboard_used": {
+   "src": "M_walnut_sideboard_used",
+   "glass": false,
+   "base": "walnut_veneer_02_diff_2k.jpg",
+   "tint": [
+    0.62,
+    0.47,
+    0.38
+   ],
+   "rough": "walnut_veneer_02_rough_2k.jpg",
+   "metal": 0.0,
+   "normal": "walnut_veneer_02_nor_gl_2k.jpg"
+  },
+  "tripo_material_86a0df81-d543-4298-aeff-86e56ded21cc.001": {
+   "src": "tripo_material_86a0df81-d543-4298-aeff-86e56ded21cc.001",
+   "glass": false,
+   "base": "guitar_amplifier_3d_model_basecolor.jpg.003",
+   "rm": "guitar_amplifier_3d_model_rm.jpg.003",
+   "normal": "guitar_amplifier_3d_model_normal.png.003"
+  },
+  "tripo_material_65ed2463-4a20-4ec5-a3c4-a42581a91510.003": {
+   "src": "tripo_material_65ed2463-4a20-4ec5-a3c4-a42581a91510.003",
+   "glass": false,
+   "base": "abstract_creature_3d_model_basecolor.jpg.006",
+   "rm": "abstract_creature_3d_model_rm.jpg.006",
+   "normal": "abstract_creature_3d_model_normal.png.006"
+  },
+  "tripo_material_81d78c41-e554-4620-986f-e4641d56b0e8.001": {
+   "src": "tripo_material_81d78c41-e554-4620-986f-e4641d56b0e8.001",
+   "glass": false,
+   "base": "teal_retro_robot_3d_model_basecolor.jpg.003",
+   "rm": "teal_retro_robot_3d_model_rm.jpg.003",
+   "normal": "teal_retro_robot_3d_model_normal.png.003"
+  },
+  "tripo_material_2726b114-ba84-48e3-9fdf-d38d5952703f.003": {
+   "src": "tripo_material_2726b114-ba84-48e3-9fdf-d38d5952703f.003",
+   "glass": false,
+   "base": "ghost_character_3d_model_basecolor.jpg.006",
+   "rm": "ghost_character_3d_model_rm.jpg.006",
+   "normal": "ghost_character_3d_model_normal.png.006"
+  },
+  "tripo_material_2726b114-ba84-48e3-9fdf-d38d5952703f.002": {
+   "src": "tripo_material_2726b114-ba84-48e3-9fdf-d38d5952703f.002",
+   "glass": false,
+   "base": "ghost_character_3d_model_basecolor.jpg.007",
+   "rm": "ghost_character_3d_model_rm.jpg.007",
+   "normal": "ghost_character_3d_model_normal.png.007"
+  },
+  "tripo_material_65ed2463-4a20-4ec5-a3c4-a42581a91510.002": {
+   "src": "tripo_material_65ed2463-4a20-4ec5-a3c4-a42581a91510.002",
+   "glass": false,
+   "base": "abstract_creature_3d_model_basecolor.jpg.007",
+   "rm": "abstract_creature_3d_model_rm.jpg.007",
+   "normal": "abstract_creature_3d_model_normal.png.007"
+  },
+  "M_spines_spines3": {
+   "src": "M_spines_spines3",
+   "glass": false,
+   "base": "spines3.png",
+   "roughV": 0.57,
+   "metal": 0.0
+  },
+  "M_book_pages": {
+   "src": "M_book_pages",
+   "glass": false,
+   "color": [
+    1.0,
+    0.93,
+    0.8
+   ],
+   "roughV": 0.5,
+   "metal": 0.0
+  },
+  "M_spines_spines1": {
+   "src": "M_spines_spines1",
+   "glass": false,
+   "base": "spines1.png",
+   "roughV": 0.57,
+   "metal": 0.0
+  },
+  "M_spines_spines2": {
+   "src": "M_spines_spines2",
+   "glass": false,
+   "base": "spines2.png",
+   "roughV": 0.57,
+   "metal": 0.0
+  },
+  "M_bookled_diffuser": {
+   "src": "M_bookled_diffuser",
+   "glass": false,
+   "color": [
+    0.9,
+    0.9,
+    0.88
+   ],
+   "roughV": 0.4,
+   "metal": 0.0
+  },
+  "M_aluminium": {
+   "src": "M_aluminium",
+   "glass": false,
+   "color": [
+    0.62,
+    0.62,
+    0.6
+   ],
+   "roughV": 1.0,
+   "metal": 1.0
+  },
+  "M_rubber": {
+   "src": "M_rubber",
+   "glass": false,
+   "color": [
+    0.02,
+    0.02,
+    0.02
+   ],
+   "roughV": 0.9,
+   "metal": 0.0
+  },
+  "tripo_material_8ef44774-665c-420e-9eb5-608cc8cace5b.001": {
+   "src": "tripo_material_8ef44774-665c-420e-9eb5-608cc8cace5b.001",
+   "glass": false,
+   "base": "camera_3d_model_basecolor.jpg.003",
+   "rm": "camera_3d_model_rm.jpg.003",
+   "normal": "camera_3d_model_normal.png.003"
+  },
+  "M_deskmat_used": {
+   "src": "M_deskmat_used",
+   "glass": false,
+   "color": [
+    0.085,
+    0.085,
+    0.09
+   ],
+   "roughV": 0.89,
+   "metal": 0.0
+  },
+  "tripo_material_501c41c3-d955-4e76-b5fd-09273f9c57fe.001": {
+   "src": "tripo_material_501c41c3-d955-4e76-b5fd-09273f9c57fe.001",
+   "glass": false,
+   "base": "podcasting_microphone_3d_model_basecolor.jpg.003",
+   "rm": "podcasting_microphone_3d_model_rm.jpg.003",
+   "normal": "podcasting_microphone_3d_model_normal.png.003"
+  },
+  "M_cork": {
+   "src": "M_cork",
+   "glass": false,
+   "color": [
+    0.42,
+    0.3,
+    0.19
+   ],
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "tripo_material_95f9e0a7-5758-4b28-ad35-37061d1bd1e1": {
+   "src": "tripo_material_95f9e0a7-5758-4b28-ad35-37061d1bd1e1",
+   "glass": false,
+   "base": "earbuds_charging_case_3d_model_basecolor.003",
+   "rm": "earbuds_charging_case_3d_model_rm.003",
+   "normal": "earbuds_charging_case_3d_model_normal.003"
+  },
+  "stationery_supplies.003": {
+   "src": "stationery_supplies.003",
+   "glass": false,
+   "base": "stationery_supplies_diff",
+   "rough": "stationery_supplies_metal-stationery_supplies_rough",
+   "metal": 0.0,
+   "normal": "stationery_supplies_nor_gl"
+  },
+  "tripo_material_f9510f99-8400-406c-aad9-e422b0238816.001": {
+   "src": "tripo_material_f9510f99-8400-406c-aad9-e422b0238816.001",
+   "glass": false,
+   "base": "eyeglasses_3d_model_basecolor.jpg.003",
+   "rm": "eyeglasses_3d_model_rm.jpg.003",
+   "normal": "eyeglasses_3d_model_normal.png.003"
+  },
+  "tripo_material_19af21bc-a66b-48d1-83b1-74ba611563ec.001": {
+   "src": "tripo_material_19af21bc-a66b-48d1-83b1-74ba611563ec.001",
+   "glass": false,
+   "base": "camera_lens_3d_model_basecolor.jpg.006",
+   "rm": "camera_lens_3d_model_rm.jpg.006",
+   "normal": "camera_lens_3d_model_normal.png.006"
+  },
+  "office_notepads.002": {
+   "src": "office_notepads.002",
+   "glass": false,
+   "base": "office_notepads_diff",
+   "rough": "office_notepads_rough",
+   "metal": 0.0,
+   "normal": "office_notepads_nor_gl"
+  },
+  "binder_notebook": {
+   "src": "binder_notebook",
+   "glass": false,
+   "base": "binder_notebook_diff",
+   "rough": "binder_notebook_metal-binder_notebook_rough",
+   "metal": 0.0,
+   "normal": "binder_notebook_nor_gl"
+  },
+  "stationery_supplies.001": {
+   "src": "stationery_supplies.001",
+   "glass": false,
+   "base": "stationery_supplies_diff",
+   "rough": "stationery_supplies_metal-stationery_supplies_rough",
+   "metal": 0.0,
+   "normal": "stationery_supplies_nor_gl"
+  },
+  "stationery_supplies": {
+   "src": "stationery_supplies",
+   "glass": false,
+   "base": "stationery_supplies_diff",
+   "rough": "stationery_supplies_metal-stationery_supplies_rough",
+   "metal": 0.0,
+   "normal": "stationery_supplies_nor_gl"
+  },
+  "stationery_supplies.004": {
+   "src": "stationery_supplies.004",
+   "glass": false,
+   "base": "stationery_supplies_diff",
+   "rough": "stationery_supplies_metal-stationery_supplies_rough",
+   "metal": 0.0,
+   "normal": "stationery_supplies_nor_gl"
+  },
+  "stationery_supplies.002": {
+   "src": "stationery_supplies.002",
+   "glass": false,
+   "base": "stationery_supplies_diff",
+   "rough": "stationery_supplies_metal-stationery_supplies_rough",
+   "metal": 0.0,
+   "normal": "stationery_supplies_nor_gl"
+  },
+  "tripo_material_9a3d3ff0-ecba-4004-9d0c-5444fe769bfb.001": {
+   "src": "tripo_material_9a3d3ff0-ecba-4004-9d0c-5444fe769bfb.001",
+   "glass": false,
+   "base": "pencil_holder_3d_model_basecolor.jpg.003",
+   "rm": "pencil_holder_3d_model_rm.jpg.003",
+   "normal": "pencil_holder_3d_model_normal.png.003"
+  },
+  "M_phone_body": {
+   "src": "M_phone_body",
+   "glass": false,
+   "color": [
+    0.1,
+    0.1,
+    0.11
+   ],
+   "roughV": 1.0,
+   "metal": 1.0
+  },
+  "postcard_set_01": {
+   "src": "postcard_set_01",
+   "glass": false,
+   "base": "postcard_set_01_diff",
+   "rough": "postcard_set_01_rough",
+   "metal": 0.0,
+   "normal": "postcard_set_01_nor_gl"
+  },
+  "M_plastic_black": {
+   "src": "M_plastic_black",
+   "glass": false,
+   "color": [
+    0.025,
+    0.025,
+    0.027
+   ],
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "M_sd_label": {
+   "src": "M_sd_label",
+   "glass": false,
+   "color": [
+    0.1,
+    0.22,
+    0.55
+   ],
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "M_sd_label_red": {
+   "src": "M_sd_label_red",
+   "glass": false,
+   "color": [
+    0.55,
+    0.1,
+    0.08
+   ],
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "office_notepads.001": {
+   "src": "office_notepads.001",
+   "glass": false,
+   "base": "office_notepads_diff",
+   "rough": "office_notepads_rough",
+   "metal": 0.0,
+   "normal": "office_notepads_nor_gl"
+  },
+  "office_notepads": {
+   "src": "office_notepads",
+   "glass": false,
+   "base": "office_notepads_diff",
+   "rough": "office_notepads_rough",
+   "metal": 0.0,
+   "normal": "office_notepads_nor_gl"
+  },
+  "digital_wrist_watch": {
+   "src": "digital_wrist_watch",
+   "glass": false,
+   "base": "digital_wrist_watch_diff",
+   "rough": "digital_wrist_watch_metal-digital_wrist_watch_rough",
+   "metal": 0.0,
+   "normal": "digital_wrist_watch_nor_gl"
+  },
+  "digital_wrist_watch_glass": {
+   "src": "digital_wrist_watch_glass",
+   "glass": true,
+   "base": "digital_wrist_watch_diff",
+   "rough": "digital_wrist_watch_metal-digital_wrist_watch_rough",
+   "metal": 0.0,
+   "normal": "digital_wrist_watch_nor_gl"
+  },
+  "M_art_photo_bw": {
+   "src": "M_art_photo_bw",
+   "glass": false,
+   "base": "photo_bw.png",
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "M_paper_white": {
+   "src": "M_paper_white",
+   "glass": false,
+   "color": [
+    0.88,
+    0.87,
+    0.84
+   ],
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "M_art_poster": {
+   "src": "M_art_poster",
+   "glass": false,
+   "base": "poster.png",
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "M_art_illust": {
+   "src": "M_art_illust",
+   "glass": false,
+   "base": "illust.png",
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "tripo_material_eb06ef35-119a-404a-91a1-153eea570394.001": {
+   "src": "tripo_material_eb06ef35-119a-404a-91a1-153eea570394.001",
+   "glass": false,
+   "base": "sunburst_electric_guitar_3d_model_basecolor.jpg.003",
+   "rm": "sunburst_electric_guitar_3d_model_rm.jpg.003",
+   "normal": "sunburst_electric_guitar_3d_model_normal.png.003"
+  },
+  "tripo_material_d74ef9d6-7c4c-4c9c-995a-d3796634d0a0.001": {
+   "src": "tripo_material_d74ef9d6-7c4c-4c9c-995a-d3796634d0a0.001",
+   "glass": false,
+   "base": "headphones_3d_model_basecolor.jpg.003",
+   "rm": "headphones_3d_model_rm.jpg.003",
+   "normal": "headphones_3d_model_normal.png.003"
+  },
+  "tripo_material_fe5bbdc9-6bc8-4a3f-9978-0cb552add2eb": {
+   "src": "tripo_material_fe5bbdc9-6bc8-4a3f-9978-0cb552add2eb",
+   "glass": false,
+   "base": "camera_bag_3d_model_basecolor.jpg.003",
+   "rm": "camera_bag_3d_model_rm.jpg.003",
+   "normal": "camera_bag_3d_model_normal.png.003"
+  },
+  "M_glide": {
+   "src": "M_glide",
+   "glass": false,
+   "color": [
+    0.025,
+    0.025,
+    0.027
+   ],
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "M_webbing": {
+   "src": "M_webbing",
+   "glass": false,
+   "color": [
+    0.034,
+    0.034,
+    0.037
+   ],
+   "roughV": 0.78,
+   "metal": 0.0
+  },
+  "tripo_material_a8ef590e-950f-4f54-9224-a8a18ecc2c1c": {
+   "src": "tripo_material_a8ef590e-950f-4f54-9224-a8a18ecc2c1c",
+   "glass": false,
+   "base": "baseball_cap_3d_model_basecolor.jpg.003",
+   "rm": "baseball_cap_3d_model_rm.jpg.003",
+   "normal": "baseball_cap_3d_model_normal.png.003"
+  },
+  "tripo_material_89688eb5-ddbb-454d-ba4f-7508f9d8e7b4.001": {
+   "src": "tripo_material_89688eb5-ddbb-454d-ba4f-7508f9d8e7b4.001",
+   "glass": false,
+   "base": "audio_interface_3d_model_basecolor.jpg.003",
+   "rm": "audio_interface_3d_model_rm.jpg.003",
+   "normal": "audio_interface_3d_model_normal.png.003"
+  },
+  "tripo_material_0d4d14d5-8a03-4589-82c9-1c7da7d6a70d": {
+   "src": "tripo_material_0d4d14d5-8a03-4589-82c9-1c7da7d6a70d",
+   "glass": false,
+   "base": "white_keyboard_3d_model_basecolor.jpg.003",
+   "rm": "white_keyboard_3d_model_rm.jpg.003",
+   "normal": "white_keyboard_3d_model_normal.png.003"
+  },
+  "PR_ladder_book0_M_back": {
+   "src": "PR_ladder_book0_M_back",
+   "glass": false,
+   "color": [
+    0.1,
+    0.22,
+    0.14
+   ],
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "M_bookcover_0": {
+   "src": "M_bookcover_0",
+   "glass": false,
+   "base": "books3.png",
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "PR_ladder_book1_M_back": {
+   "src": "PR_ladder_book1_M_back",
+   "glass": false,
+   "color": [
+    0.85,
+    0.84,
+    0.8
+   ],
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "M_bookcover_1": {
+   "src": "M_bookcover_1",
+   "glass": false,
+   "base": "books3.png",
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "PR_ladder_book2_M_back": {
+   "src": "PR_ladder_book2_M_back",
+   "glass": false,
+   "color": [
+    0.85,
+    0.32,
+    0.06
+   ],
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "M_bookcover_2": {
+   "src": "M_bookcover_2",
+   "glass": false,
+   "base": "books3.png",
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "Material.002": {
+   "src": "Material.002",
+   "glass": false,
+   "color": [
+    0.3467,
+    0.3467,
+    0.3467
+   ],
+   "roughV": 0.1,
+   "metal": 0.85,
+   "normal": "Image_0.006"
+  },
+  "Material.003": {
+   "src": "Material.003",
+   "glass": false,
+   "base": "Image_1.006",
+   "roughV": 0.1,
+   "metal": 0.0
+  },
+  "Material.001": {
+   "src": "Material.001",
+   "glass": false,
+   "color": [
+    0.3467,
+    0.3467,
+    0.3467
+   ],
+   "roughV": 0.1,
+   "metal": 0.85
+  },
+  "Material.016": {
+   "src": "Material.016",
+   "glass": false,
+   "color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "roughV": 0.1,
+   "metal": 0.0
+  },
+  "Material.005": {
+   "src": "Material.005",
+   "glass": false,
+   "color": [
+    0.3467,
+    0.3467,
+    0.3467
+   ],
+   "roughV": 0.1,
+   "metal": 0.85,
+   "normal": "Image_0.007"
+  },
+  "Material.007": {
+   "src": "Material.007",
+   "glass": false,
+   "base": "Image_1.007",
+   "roughV": 0.1,
+   "metal": 0.0
+  },
+  "Material.004": {
+   "src": "Material.004",
+   "glass": false,
+   "color": [
+    0.3467,
+    0.3467,
+    0.3467
+   ],
+   "roughV": 0.1,
+   "metal": 0.85
+  },
+  "Material.006": {
+   "src": "Material.006",
+   "glass": false,
+   "color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "roughV": 0.1,
+   "metal": 0.0
+  },
+  "tripo_material_19af21bc-a66b-48d1-83b1-74ba611563ec.002": {
+   "src": "tripo_material_19af21bc-a66b-48d1-83b1-74ba611563ec.002",
+   "glass": false,
+   "base": "camera_lens_3d_model_basecolor.jpg.007",
+   "rm": "camera_lens_3d_model_rm.jpg.007",
+   "normal": "camera_lens_3d_model_normal.png.007"
+  },
+  "standing_picture_frame_01_artwork": {
+   "src": "standing_picture_frame_01_artwork",
+   "glass": false,
+   "base": "photo_color.png",
+   "rough": "standing_picture_frame_01_artwork_rough",
+   "metal": 0.0,
+   "normal": "standing_picture_frame_01_artwork_nor_gl"
+  },
+  "standing_picture_frame_01": {
+   "src": "standing_picture_frame_01",
+   "glass": false,
+   "base": "standing_picture_frame_01_diff",
+   "rough": "standing_picture_frame_01_metal-standing_picture_frame_01_rough",
+   "metal": 0.0,
+   "normal": "standing_picture_frame_01_nor_gl"
+  },
+  "vintage_video_camera": {
+   "src": "vintage_video_camera",
+   "glass": false,
+   "base": "vintage_video_camera_diff",
+   "rough": "vintage_video_camera_metal-vintage_video_camera_rough",
+   "metal": 0.0,
+   "normal": "vintage_video_camera_nor_gl"
+  },
+  "vintage_video_camera_glass": {
+   "src": "vintage_video_camera_glass",
+   "glass": true,
+   "base": "vintage_video_camera_diff",
+   "rough": "vintage_video_camera_metal-vintage_video_camera_rough",
+   "metal": 0.0,
+   "normal": "vintage_video_camera_nor_gl"
+  },
+  "tripo_material_1a7266dd-2a4b-4372-b471-fc006f803b7b": {
+   "src": "tripo_material_1a7266dd-2a4b-4372-b471-fc006f803b7b",
+   "glass": false,
+   "base": "desk_lamp_3d_model_basecolor.003",
+   "rm": "desk_lamp_3d_model_rm.003",
+   "normal": "desk_lamp_3d_model_normal.003"
+  },
+  "M_sleeve_album3": {
+   "src": "M_sleeve_album3",
+   "glass": false,
+   "base": "album4.png",
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "M_plastic_white": {
+   "src": "M_plastic_white",
+   "glass": false,
+   "color": [
+    0.82,
+    0.82,
+    0.8
+   ],
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "M_guitar_cable": {
+   "src": "M_guitar_cable",
+   "glass": false,
+   "color": [
+    0.018,
+    0.018,
+    0.02
+   ],
+   "roughV": 0.5,
+   "metal": 0.0
+  },
+  "M_life2_note0": {
+   "src": "M_life2_note0",
+   "glass": false,
+   "base": "storyboard.png",
+   "tint": [
+    0.86,
+    0.8,
+    0.5
+   ],
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "M_life2_note1": {
+   "src": "M_life2_note1",
+   "glass": false,
+   "base": "storyboard.png",
+   "tint": [
+    0.78,
+    0.83,
+    0.8
+   ],
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "M_pick": {
+   "src": "M_pick",
+   "glass": false,
+   "color": [
+    0.3,
+    0.1,
+    0.05
+   ],
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "M_plug_metal": {
+   "src": "M_plug_metal",
+   "glass": false,
+   "color": [
+    0.62,
+    0.6,
+    0.56
+   ],
+   "roughV": 0.3,
+   "metal": 1.0
+  },
+  "M_life2_contact": {
+   "src": "M_life2_contact",
+   "glass": false,
+   "base": "contact_sheet.png",
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "M_life2_storyboard": {
+   "src": "M_life2_storyboard",
+   "glass": false,
+   "base": "storyboard.png",
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "M_ssd": {
+   "src": "M_ssd",
+   "glass": false,
+   "color": [
+    0.36,
+    0.37,
+    0.39
+   ],
+   "roughV": 1.0,
+   "metal": 0.85
+  },
+  "M_masking_tape": {
+   "src": "M_masking_tape",
+   "glass": false,
+   "color": [
+    0.78,
+    0.71,
+    0.55
+   ],
+   "roughV": 0.75,
+   "metal": 0.0
+  },
+  "M_life_book_back": {
+   "src": "M_life_book_back",
+   "glass": false,
+   "color": [
+    0.035,
+    0.09,
+    0.055
+   ],
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "M_cable_white": {
+   "src": "M_cable_white",
+   "glass": false,
+   "color": [
+    0.8,
+    0.8,
+    0.78
+   ],
+   "roughV": 0.45,
+   "metal": 0.0
+  },
+  "M_coffee": {
+   "src": "M_coffee",
+   "glass": false,
+   "color": [
+    0.035,
+    0.016,
+    0.008
+   ],
+   "roughV": 0.05,
+   "metal": 0.0
+  },
+  "M_coffee_ring": {
+   "src": "M_coffee_ring",
+   "glass": false,
+   "color": [
+    0.2,
+    0.12,
+    0.07
+   ],
+   "roughV": 0.8,
+   "metal": 0.0
+  },
+  "Slipper_bottom.001": {
+   "src": "Slipper_bottom.001",
+   "glass": false,
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughV": 1.0,
+   "metal": 0.0,
+   "normal": "Fabric005_2K_Normal.jpg.003"
+  },
+  "Slipper_main.001": {
+   "src": "Slipper_main.001",
+   "glass": false,
+   "color": [
+    0.5305,
+    0.8252,
+    0.4323
+   ],
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "Slipper_wing.001": {
+   "src": "Slipper_wing.001",
+   "glass": false,
+   "base": "colorful-dots-background-png.png.003",
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "Slipper_wing 2.001": {
+   "src": "Slipper_wing 2.001",
+   "glass": false,
+   "base": "colorful-dots-background-png.png.003",
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "tripo_material_696eb26b-a5a1-4e04-b607-1bc8ad83f498": {
+   "src": "tripo_material_696eb26b-a5a1-4e04-b607-1bc8ad83f498",
+   "glass": false,
+   "base": "microphone_3d_model_basecolor.jpg.003",
+   "rm": "microphone_3d_model_rm.jpg.003",
+   "normal": "microphone_3d_model_normal.png.003"
+  },
+  "M_screen": {
+   "src": "M_screen",
+   "glass": false,
+   "emit": 0.6000000238418579,
+   "emitImage": "editor.png",
+   "color": [
+    0.008,
+    0.008,
+    0.01
+   ],
+   "roughV": 0.27,
+   "metal": 0.0
+  },
+  "tripo_material_86626b6f-e6f4-4771-bd45-fb418fb13396.001": {
+   "src": "tripo_material_86626b6f-e6f4-4771-bd45-fb418fb13396.001",
+   "glass": false,
+   "base": "computer_monitor_3d_model_basecolor.jpg.003",
+   "rm": "computer_monitor_3d_model_rm.jpg.003",
+   "normal": "computer_monitor_3d_model_normal.png.003"
+  },
+  "mouse2": {
+   "src": "mouse2",
+   "glass": false,
+   "color": [
+    0.0,
+    0.004,
+    0.0104
+   ],
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "mouse": {
+   "src": "mouse",
+   "glass": false,
+   "color": [
+    0.0283,
+    0.0292,
+    0.0299
+   ],
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "mouse_light": {
+   "src": "mouse_light",
+   "glass": false,
+   "color": [
+    0.8,
+    0.0085,
+    0.0
+   ],
+   "roughV": 0.961,
+   "metal": 0.0
+  },
+  "plastic": {
+   "src": "plastic",
+   "glass": false,
+   "color": [
+    0.0271,
+    0.0271,
+    0.0271
+   ],
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "tripo_material_7bf59db5-4712-44e8-89f1-47a1630d3a37.001": {
+   "src": "tripo_material_7bf59db5-4712-44e8-89f1-47a1630d3a37.001",
+   "glass": false,
+   "base": "plain_ceramic_mug_3d_model_basecolor.jpg.003",
+   "rm": "plain_ceramic_mug_3d_model_rm.jpg.003",
+   "normal": "plain_ceramic_mug_3d_model_normal.png.003"
+  },
+  "potted_plant_04": {
+   "src": "potted_plant_04",
+   "glass": false,
+   "base": "potted_plant_04_diff",
+   "rough": "potted_plant_04_rough",
+   "metal": 0.0,
+   "normal": "potted_plant_04_nor_gl"
+  },
+  "leaf.001": {
+   "src": "leaf.001",
+   "glass": false,
+   "base": "Philodendron_1_dif_1.jpg.003",
+   "roughV": 1.0,
+   "metal": 0.0,
+   "normal": "Philodendron_1_norm.jpg.003"
+  },
+  "Material.008": {
+   "src": "Material.008",
+   "glass": false,
+   "base": "outdoor soil1.jpeg.007",
+   "roughV": 1.0,
+   "metal": 0.0,
+   "normal": "outdoor soil1.jpeg.008"
+  },
+  "TERRACOTTA_PLANTER_TALL_Mat": {
+   "src": "TERRACOTTA_PLANTER_TALL_Mat",
+   "glass": false,
+   "base": "JJI54559851144.jpg.006",
+   "roughV": 1.0,
+   "metal": 0.0,
+   "normal": "JJI54559851144.jpg.007"
+  },
+  "tripo_material_594f3d3a-0abb-4fc0-bece-5616985ed71a.001": {
+   "src": "tripo_material_594f3d3a-0abb-4fc0-bece-5616985ed71a.001",
+   "glass": false,
+   "base": "compact_home_printer_3d_model_basecolor.jpg.003",
+   "rm": "compact_home_printer_3d_model_rm.jpg.003",
+   "normal": "compact_home_printer_3d_model_normal.png.003"
+  },
+  "M_sleeve_album1": {
+   "src": "M_sleeve_album1",
+   "glass": false,
+   "base": "album2.png",
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "M_sleeve_00": {
+   "src": "M_sleeve_00",
+   "glass": false,
+   "color": [
+    0.86,
+    0.85,
+    0.8
+   ],
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "M_sleeve_album4": {
+   "src": "M_sleeve_album4",
+   "glass": false,
+   "base": "album5.png",
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "M_sleeve_07": {
+   "src": "M_sleeve_07",
+   "glass": false,
+   "color": [
+    0.62,
+    0.3,
+    0.16
+   ],
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "M_sleeve_album2": {
+   "src": "M_sleeve_album2",
+   "glass": false,
+   "base": "album3.png",
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "M_sleeve_05": {
+   "src": "M_sleeve_05",
+   "glass": false,
+   "color": [
+    0.05,
+    0.05,
+    0.05
+   ],
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "M_sleeve_album0": {
+   "src": "M_sleeve_album0",
+   "glass": false,
+   "base": "album1.png",
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "M_sleeve_04": {
+   "src": "M_sleeve_04",
+   "glass": false,
+   "color": [
+    0.76,
+    0.58,
+    0.14
+   ],
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "M_sleeve_02": {
+   "src": "M_sleeve_02",
+   "glass": false,
+   "color": [
+    0.5,
+    0.09,
+    0.08
+   ],
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "M_sleeve_01": {
+   "src": "M_sleeve_01",
+   "glass": false,
+   "color": [
+    0.8,
+    0.79,
+    0.75
+   ],
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "M_sleeve_03": {
+   "src": "M_sleeve_03",
+   "glass": false,
+   "color": [
+    0.1,
+    0.15,
+    0.3
+   ],
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "M_sleeve_06": {
+   "src": "M_sleeve_06",
+   "glass": false,
+   "color": [
+    0.18,
+    0.27,
+    0.2
+   ],
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "M_rug": {
+   "src": "M_rug",
+   "glass": false,
+   "base": "poly_wool_herringbone_diff_2k.jpg",
+   "tint": [
+    0.28,
+    0.28,
+    0.3
+   ],
+   "rough": "poly_wool_herringbone_rough_2k.jpg",
+   "metal": 0.0,
+   "normal": "poly_wool_herringbone_nor_gl_2k.jpg"
+  },
+  "M_rug_fringe": {
+   "src": "M_rug_fringe",
+   "glass": false,
+   "color": [
+    0.5,
+    0.48,
+    0.45
+   ],
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "M_art_small": {
+   "src": "M_art_small",
+   "glass": false,
+   "color": [
+    0.8,
+    0.72,
+    0.55
+   ],
+   "roughV": 1.0,
+   "metal": 0.0
+  },
+  "binoculars": {
+   "src": "binoculars",
+   "glass": false,
+   "base": "binoculars_diff",
+   "rough": "binoculars_metal-binoculars_rough",
+   "metal": 0.0,
+   "normal": "binoculars_nor_gl"
+  },
+  "binoculars_glass": {
+   "src": "binoculars_glass",
+   "glass": true,
+   "base": "binoculars_diff",
+   "rough": "binoculars_metal-binoculars_rough",
+   "metal": 0.0,
+   "normal": "binoculars_nor_gl"
+  },
+  "Camera_01_lens_body": {
+   "src": "Camera_01_lens_body",
+   "glass": false,
+   "base": "Camera_01_lens_body_diff",
+   "rough": "Camera_01_lens_body_metallic-Camera_01_lens_body_roughness",
+   "metal": 0.0,
+   "normal": "Camera_01_lens_body_nor_gl"
+  },
+  "Camera_01_lens": {
+   "src": "Camera_01_lens",
+   "glass": true,
+   "color": [
+    0.8,
+    0.8,
+    0.8
+   ],
+   "roughV": 0.0,
+   "metal": 0.0
+  },
+  "Camera_01_body": {
+   "src": "Camera_01_body",
+   "glass": false,
+   "base": "Camera_01_body_diff",
+   "rough": "Camera_01_body_metallic-Camera_01_body_roughness",
+   "metal": 0.0,
+   "normal": "Camera_01_body_nor_gl"
+  },
+  "Camera_01_strap": {
+   "src": "Camera_01_strap",
+   "glass": false,
+   "base": "Camera_01_strap_diff",
+   "rough": "Camera_01_strap_metallic-Camera_01_strap_roughness",
+   "metal": 0.0,
+   "normal": "Camera_01_strap_nor_gl"
+  },
+  "portable_cassette_player": {
+   "src": "portable_cassette_player",
+   "glass": false,
+   "base": "portable_cassette_player_diff",
+   "rough": "portable_cassette_player_metal-portable_cassette_player_rough",
+   "metal": 0.0,
+   "normal": "portable_cassette_player_nor_gl"
+  },
+  "portable_cassette_player_glass": {
+   "src": "portable_cassette_player_glass",
+   "glass": true,
+   "base": "portable_cassette_player_diff",
+   "rough": "portable_cassette_player_metal-portable_cassette_player_rough",
+   "metal": 0.0,
+   "normal": "portable_cassette_player_nor_gl"
+  },
+  "alarm_clock_01": {
+   "src": "alarm_clock_01",
+   "glass": false,
+   "base": "alarm_clock_01_diff.png",
+   "rough": "alarm_clock_01_metal.png-alarm_clock_01_rough.png",
+   "metal": 0.0,
+   "normal": "alarm_clock_01_nor_gl.png"
+  },
+  "alarm_clock_01_Glass": {
+   "src": "alarm_clock_01_Glass",
+   "glass": true,
+   "base": "alarm_clock_01_diff.png",
+   "rough": "alarm_clock_01_metal.png-alarm_clock_01_rough.png",
+   "metal": 0.0,
+   "normal": "alarm_clock_01_nor_gl.png"
+  },
+  "tripo_material_64a5b9c2-ce36-4e7b-8921-d0ec09272fbf.001": {
+   "src": "tripo_material_64a5b9c2-ce36-4e7b-8921-d0ec09272fbf.001",
+   "glass": false,
+   "base": "skateboard_3d_model_basecolor.jpg.003",
+   "rm": "skateboard_3d_model_rm.jpg.003",
+   "normal": "skateboard_3d_model_normal.png.003"
+  },
+  "tripo_material_c9f4106f-554d-4587-82a4-a663e054e0c1.001": {
+   "src": "tripo_material_c9f4106f-554d-4587-82a4-a663e054e0c1.001",
+   "glass": false,
+   "base": "stereo_amplifier_3d_model_basecolor.jpg.003",
+   "rm": "stereo_amplifier_3d_model_rm.jpg.003",
+   "normal": "stereo_amplifier_3d_model_normal.png.003"
+  },
+  "tripo_material_f1c81f87-b857-4b3b-804d-bfd5a82e0874.001": {
+   "src": "tripo_material_f1c81f87-b857-4b3b-804d-bfd5a82e0874.001",
+   "glass": false,
+   "base": "vinyl_record_turntable_3d_model_basecolor.jpg.003",
+   "rm": "vinyl_record_turntable_3d_model_rm.jpg.003",
+   "normal": "vinyl_record_turntable_3d_model_normal.png.003"
+  },
+  "ceramic_vase_03": {
+   "src": "ceramic_vase_03",
+   "glass": false,
+   "base": "ceramic_vase_03_diff",
+   "rough": "ceramic_vase_03_rough",
+   "metal": 0.0,
+   "normal": "ceramic_vase_03_nor_gl"
+  },
+  "industrial_wall_sconce": {
+   "src": "industrial_wall_sconce",
+   "glass": false,
+   "base": "industrial_wall_sconce_diff",
+   "rough": "industrial_wall_sconce_metal-industrial_wall_sconce_rough.png",
+   "metal": 0.0,
+   "normal": "industrial_wall_sconce_nor_gl"
+  },
+  "industrial_wall_sconce_bulb": {
+   "src": "industrial_wall_sconce_bulb",
+   "glass": false,
+   "base": "industrial_wall_sconce_bulb_diff",
+   "rough": "industrial_wall_sconce_metal-industrial_wall_sconce_rough.png",
+   "metal": 0.0
+  },
+  "M_door": {
+   "src": "M_door",
+   "glass": false,
+   "base": "walnut_veneer_02_diff_2k.jpg",
+   "tint": [
+    0.36,
+    0.28,
+    0.24
+   ],
+   "rough": "walnut_veneer_02_rough_2k.jpg",
+   "metal": 0.0,
+   "normal": "walnut_veneer_02_nor_gl_2k.jpg"
+  },
+  "M_ceiling": {
+   "src": "M_ceiling",
+   "glass": false,
+   "base": "white_stucco_diff_2k.jpg",
+   "tint": [
+    0.97,
+    0.96,
+    0.93
+   ],
+   "rough": "white_stucco_rough_2k.jpg",
+   "metal": 0.0,
+   "normal": "white_stucco_nor_gl_2k.jpg"
+  },
+  "M_blind": {
+   "src": "M_blind",
+   "glass": false,
+   "color": [
+    0.86,
+    0.86,
+    0.84
+   ],
+   "roughV": 0.5,
+   "metal": 0.0
+  },
+  "M_floor_oak": {
+   "src": "M_floor_oak",
+   "glass": false,
+   "base": "oak_wood_planks_diff_2k.jpg",
+   "tint": [
+    1.45,
+    1.32,
+    1.12
+   ],
+   "rough": "oak_wood_planks_rough_2k.jpg",
+   "metal": 0.0,
+   "normal": "oak_wood_planks_nor_gl_2k.jpg"
+  },
+  "M_wall": {
+   "src": "M_wall",
+   "glass": false,
+   "base": "white_stucco_diff_2k.jpg",
+   "tint": [
+    0.93,
+    0.9,
+    0.84
+   ],
+   "rough": "white_stucco_rough_2k.jpg",
+   "metal": 0.0,
+   "normal": "white_stucco_nor_gl_2k.jpg"
+  }
+ },
+ "samples": {
+  "base": 768,
+  "axis": 256,
+  "sun": 64,
+  "extra": 1024
+ },
+ "counts": {
+  "objects": 783,
+  "samples": 3396556
+ },
+ "ext_materials": [
+  "M_ex_Facade020A",
+  "M_ex_concrete_pole",
+  "M_ex_ground",
+  "M_ex_jp_balcony",
+  "M_ex_jp_corridor",
+  "M_ex_wire"
+ ],
+ "states": [
+  {
+   "name": "lowsun",
+   "frame": 300,
+   "sun": {
+    "dir": [
+     0.7726312875747681,
+     -0.3476841151714325,
+     0.531184196472168
+    ],
+    "strength": 16.0,
+    "color": [
+     1.0,
+     0.8500000238418579,
+     0.6800000071525574
+    ],
+    "angle_deg": 0.59999999535218
+   },
+   "ev": 2.2799999713897705,
+   "bgStrength": 0.07699999958276749,
+   "emit": {
+    "M_screen": [
+     0.6,
+     0.25,
+     0.35,
+     0.6
+    ],
+    "mouse_light": [
+     10.0,
+     1.0,
+     0.0,
+     0.0023
+    ]
+   }
+  },
+  {
+   "name": "morning",
+   "frame": 790,
+   "sun": {
+    "dir": [
+     -0.35856857895851135,
+     -0.5976142883300781,
+     -0.7171371579170227
+    ],
+    "strength": 0.0,
+    "color": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "angle_deg": 0.59999999535218
+   },
+   "ev": 3.549999952316284,
+   "bgStrength": 0.3499999940395355,
+   "emit": {
+    "M_screen": [
+     0.9,
+     0.25,
+     0.35,
+     0.6
+    ],
+    "mouse_light": [
+     10.0,
+     1.0,
+     0.0,
+     0.0023
+    ]
+   }
+  },
+  {
+   "name": "day",
+   "frame": 615,
+   "sun": {
+    "dir": [
+     0.20739032328128815,
+     -0.8295613527297974,
+     0.5184758901596069
+    ],
+    "strength": 1.5,
+    "color": [
+     1.0,
+     0.9599999785423279,
+     0.8999999761581421
+    ],
+    "angle_deg": 0.59999999535218
+   },
+   "ev": 3.9800000190734863,
+   "bgStrength": 0.49000000953674316,
+   "emit": {
+    "M_screen": [
+     1.0,
+     0.25,
+     0.35,
+     0.6
+    ],
+    "mouse_light": [
+     10.0,
+     1.0,
+     0.0,
+     0.0023
+    ]
+   }
+  },
+  {
+   "name": "evening",
+   "frame": 668,
+   "sun": {
+    "dir": [
+     0.8229511380195618,
+     -0.051434535533189774,
+     0.5657790303230286
+    ],
+    "strength": 0.4000000059604645,
+    "color": [
+     1.0,
+     0.5,
+     0.30000001192092896
+    ],
+    "angle_deg": 0.59999999535218
+   },
+   "ev": 0.3199999928474426,
+   "bgStrength": 0.08749999850988388,
+   "emit": {
+    "M_ex_jp_corridor": [
+     0.4,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "M_ex_jp_balcony": [
+     0.4,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "M_ex_Facade020A": [
+     0.8,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "M_screen": [
+     1.6,
+     0.25,
+     0.35,
+     0.6
+    ],
+    "mouse_light": [
+     10.0,
+     1.0,
+     0.0,
+     0.0023
+    ]
+   }
+  },
+  {
+   "name": "night",
+   "frame": 722,
+   "sun": {
+    "dir": [
+     0.8036649823188782,
+     -0.22100774943828583,
+     0.5525197982788086
+    ],
+    "strength": 0.0,
+    "color": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "angle_deg": 0.59999999535218
+   },
+   "ev": -1.399999976158142,
+   "bgStrength": 0.36000001430511475,
+   "emit": {
+    "M_ex_jp_corridor": [
+     1.25,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "M_ex_jp_balcony": [
+     1.25,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "M_ex_Facade020A": [
+     2.5,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "M_bookled_diffuser": [
+     5.6,
+     1.0,
+     0.8,
+     0.58
+    ],
+    "M_screen": [
+     2.2,
+     0.25,
+     0.35,
+     0.6
+    ],
+    "mouse_light": [
+     10.0,
+     1.0,
+     0.0,
+     0.0023
+    ]
+   }
+  }
+ ],
+ "giEncoding": "cbrt"
+}
